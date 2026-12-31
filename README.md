@@ -16,6 +16,7 @@ The team places a finished video in a Google Drive folder and its details in a G
 ## How it works
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#E3F1EF','primaryTextColor':'#10273A','primaryBorderColor':'#1B5560','lineColor':'#5B8F95','clusterBkg':'#F4F8F8','clusterBorder':'#A9C9C6','titleColor':'#10273A','edgeLabelBackground':'#E3F1EF'}}}%%
 flowchart TB
   subgraph P[Check]
     direction LR
