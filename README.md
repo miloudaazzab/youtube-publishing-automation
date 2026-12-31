@@ -4,7 +4,7 @@
 
 ## The problem
 
-The school wanted to publish educational videos regularly. Uploading each file, filling in its details, adding the thumbnail and keeping track of what was already published took time away from teaching.
+Publishing several educational videos a day means uploading each file, filling in its details, adding a thumbnail and keeping track of what is already online. Doing this by hand is slow and easy to get wrong.
 
 ## The solution
 
@@ -16,21 +16,21 @@ The team places a finished video in a Google Drive folder and its details in a G
 ## How it works
 
 ```mermaid
-flowchart LR
-  A[Video in Drive<br/>details in Sheet] --> B[Check file<br/>and details]
-  B --> C{Approved?}
-  C -->|no| D[Wait and<br/>show reason]
-  C -->|yes| E[Reserve row]
-  E --> F[Upload in parts<br/>to YouTube]
-  F --> G[Save video ID]
-  G --> H[Add thumbnail]
-  H --> I[Verify on YouTube]
-  I --> J[Move original file]
+flowchart TB
+  subgraph P[Check]
+    direction LR
+    A[Video in Drive,<br/>details in Sheet] --> B[Check file<br/>and details] --> C[Check approval] --> D[Reserve row]
+  end
+  subgraph S[Publish]
+    direction LR
+    E[Upload in parts] --> F[Save video ID] --> G[Add thumbnail] --> H[Verify on YouTube<br/>and move file]
+  end
+  P --> S
 ```
 
 ## What makes it reliable
 
-- **Never uploads the same video twice.** The video ID is saved right after the upload, and any row with signs of an earlier upload is checked instead of uploaded again.
+- **Protection against double uploads.** The video ID is saved right after the upload, and any row with signs of an earlier upload is checked instead of uploaded again.
 - **Right file, right channel.** The system compares the file's checksum and confirms the YouTube channel before it starts.
 - **Early validation.** Format, length, title, description and chapters are checked before the upload.
 - **Large files in parts.** Long videos are sent in chunks, and each chunk is confirmed.
@@ -47,7 +47,7 @@ n8n · YouTube Data API · Google Drive API · Google Sheets API · JavaScript
 
 ## My role
 
-I designed the process, built the workflow with AI coding tools, and tested it on real files.
+I designed the process and built the workflow with AI coding tools.
 
 ## Source code
 
