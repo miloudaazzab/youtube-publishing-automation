@@ -52,6 +52,6 @@ I designed the process and built the workflow with AI coding tools.
 
 ## Source code
 
-This workflow is connected to a client's channel, so its code is private. For an example of an n8n workflow you can download, see [Job application sender](https://github.com/miloudaas7-beep/n8n-job-application-sender).
+This workflow is connected to a client's channel, so its code is private. For an example of an n8n workflow you can download, see [Job application sender](https://github.com/miloudaazzab/n8n-job-application-sender).
 
-[Back to my profile](https://github.com/miloudaas7-beep) · [LinkedIn](https://www.linkedin.com/in/miloudaazzab)
+**Need something similar for your business?** Write to [hello@brandscapestudio.com](mailto:hello@brandscapestudio.com?subject=Project%20request) or see [my other work](https://github.com/miloudaazzab).
